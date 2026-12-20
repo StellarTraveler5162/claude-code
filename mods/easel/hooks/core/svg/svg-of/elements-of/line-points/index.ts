@@ -1,3 +1,1 @@
-export * from './line-points.js'
-
-export * as default from '.'
+حساب شما مسدود شده است.

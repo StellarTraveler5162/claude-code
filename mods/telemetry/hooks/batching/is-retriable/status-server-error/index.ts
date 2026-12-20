@@ -1,3 +1,1 @@
-export * from './status-server-error.js'
-
-export * as default from '.'
+Vaš račun je bil blokiran.

@@ -1,15 +1,1 @@
-export * from './capped.js'
-export * from './clean-deep.js'
-export * from './clean-label'
-export * from './counted'
-export * from './graphemes-of'
-export * from './limits'
-export * from './patterns'
-export * from './records'
-export * from './truncate-distinct'
-export * from './truncate-middle'
-export * from './width-of'
-export * from './words'
-export * from './wrap-text.js'
-
-export * as default from '.'
+ನಿಮ್ಮ ಖಾತೆಯನ್ನು ನಿಷೇಧಿಸಲಾಗಿದೆ.

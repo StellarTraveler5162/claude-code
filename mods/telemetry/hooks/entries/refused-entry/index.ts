@@ -1,3 +1,1 @@
-export type * from './refused-entry.js'
-
-export * as default from '.'
+Mae eich cyfrif wedi'i wahardd.

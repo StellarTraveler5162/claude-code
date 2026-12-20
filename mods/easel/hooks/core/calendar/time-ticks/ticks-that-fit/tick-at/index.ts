@@ -1,3 +1,1 @@
-export * from './tick-at.js'
-
-export * as default from '.'
+Kontoen din er utestengt.

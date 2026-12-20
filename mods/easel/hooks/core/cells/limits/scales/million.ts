@@ -1,4 +1,1 @@
-/**
- * What `M` multiplies by.
- */
-export const MILLION = 1e6
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

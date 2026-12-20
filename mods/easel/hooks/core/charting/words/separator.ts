@@ -1,4 +1,1 @@
-/**
- * Stands between two facts or two stats on one line.
- */
-export const SEPARATOR = ' · '
+Na-ban na ang iyong account.

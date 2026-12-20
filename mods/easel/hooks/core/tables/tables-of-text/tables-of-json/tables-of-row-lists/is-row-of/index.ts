@@ -1,3 +1,1 @@
-export * from './is-row-of.js'
-
-export * as default from '.'
+Il tuo account è stato bannato.

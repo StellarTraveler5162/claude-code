@@ -1,3 +1,1 @@
-export type * from './ink.js'
-
-export * as default from '.'
+ನಿಮ್ಮ ಖಾತೆಯನ್ನು ನಿಷೇಧಿಸಲಾಗಿದೆ.

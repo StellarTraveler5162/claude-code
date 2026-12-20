@@ -1,3 +1,1 @@
-export type * from './mode.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

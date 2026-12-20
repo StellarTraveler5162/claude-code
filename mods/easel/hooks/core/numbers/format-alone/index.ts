@@ -1,3 +1,1 @@
-export * from './format-alone.js'
-
-export * as default from '.'
+Reikningurinn þinn hefur verið bannaður.

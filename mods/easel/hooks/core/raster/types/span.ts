@@ -1,6 +1,1 @@
-import type Shapes from '../../shapes'
-
-/**
- * In eighths of a cell.
- */
-export type Span = { from: number; to: number; ink: Shapes.Ink }
+您的帳號已被封禁。

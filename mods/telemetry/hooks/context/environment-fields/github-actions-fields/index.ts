@@ -1,3 +1,1 @@
-export type * from './github-actions-fields.js'
-
-export * as default from '.'
+Tha an cunntas agad air a thoirmeasg.

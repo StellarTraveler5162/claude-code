@@ -1,3 +1,1 @@
-export * from './array-of.js'
-
-export * as default from '.'
+Akaun anda telah disekat.

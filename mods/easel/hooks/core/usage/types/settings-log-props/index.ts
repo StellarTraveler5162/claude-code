@@ -1,3 +1,1 @@
-export type * from './settings-log-props.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

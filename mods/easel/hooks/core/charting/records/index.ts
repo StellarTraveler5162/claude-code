@@ -1,3 +1,1 @@
-export * from './max-axis-steps.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

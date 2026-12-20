@@ -1,3 +1,1 @@
-export * from './event-prefix.js'
-
-export * as default from '.'
+Vaš račun je bil blokiran.

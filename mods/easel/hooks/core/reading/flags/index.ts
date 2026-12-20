@@ -1,3 +1,1 @@
-export * from './span-labelling'
-
-export * as default from '.'
+Je account is geblokkeerd.

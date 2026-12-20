@@ -1,3 +1,1 @@
-export * from './measures-named.js'
-
-export * as default from '.'
+El teu compte ha estat prohibit.

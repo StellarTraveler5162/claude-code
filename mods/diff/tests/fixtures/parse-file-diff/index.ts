@@ -1,4 +1,1 @@
-export * from './file-diff-header.js'
-export * from './past-the-cap.js'
-
-export * as default from '.'
+ನಿಮ್ಮ ಖಾತೆಯನ್ನು ನಿಷೇಧಿಸಲಾಗಿದೆ.

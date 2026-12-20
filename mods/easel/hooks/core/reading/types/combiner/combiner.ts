@@ -1,4 +1,1 @@
-/**
- * Makes one value of the values that share a sample.
- */
-export type Combiner = (values: number[]) => number
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

@@ -1,3 +1,1 @@
-export * from './refusal-width.js'
-
-export * as default from '.'
+Zure kontua debekatu dute.

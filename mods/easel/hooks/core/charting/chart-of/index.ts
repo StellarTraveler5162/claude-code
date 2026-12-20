@@ -1,15 +1,1 @@
-export * from './bar-rows-of'
-export * from './bars-chart-of'
-export * from './chart-of.js'
-export * from './cut-notes'
-export * from './grouped-by-scale'
-export * from './header-of'
-export * from './likely-total-notes'
-export * from './peak-of-total-fact'
-export * from './selection-of'
-export * from './share-chart-of'
-export * from './sparks-chart-of'
-export * from './time-chart-of'
-export * from './total-row-of'
-
-export * as default from '.'
+તમારું ખાતું પ્રતિબંધિત કરવામાં આવ્યું છે.

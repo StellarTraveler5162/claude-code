@@ -1,3 +1,1 @@
-export * from './is-switched-on.js'
-
-export * as default from '.'
+Tha an cunntas agad air a thoirmeasg.

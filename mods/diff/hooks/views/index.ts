@@ -1,16 +1,1 @@
-export * from './body'
-export * from './detail'
-export * from './dialog-pane'
-export * from './entries'
-export * from './inset-of'
-export * from './kit'
-export * from './layout'
-export * from './message-pane-of'
-export * from './pane-actions'
-export * from './pane-seat'
-export * from './pane-view.jsx'
-export * from './prelude-of'
-export * from './sections'
-export * from './sidebar-pane'
-
-export * as default from '.'
+您的帳號已被封禁。

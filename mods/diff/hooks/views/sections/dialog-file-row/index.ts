@@ -1,3 +1,1 @@
-export * from './dialog-file-row.jsx'
-
-export * as default from '.'
+Jou rekening is verban.

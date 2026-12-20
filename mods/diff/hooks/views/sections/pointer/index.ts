@@ -1,3 +1,1 @@
-export * from './pointer.js'
-
-export * as default from '.'
+Sua conta foi banida.

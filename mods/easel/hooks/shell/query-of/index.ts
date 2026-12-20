@@ -1,3 +1,1 @@
-export * from './query-of.js'
-
-export * as default from '.'
+Your account has been banned.

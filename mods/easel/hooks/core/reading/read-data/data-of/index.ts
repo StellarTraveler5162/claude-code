@@ -1,14 +1,1 @@
-export * from './cell-problem-in'
-export * from './combiners'
-export * from './data-of.js'
-export * from './form-problem-in'
-export * from './measures-named'
-export * from './read-mark'
-export * from './read-table'
-export * from './series-of'
-export * from './sourced-failure'
-export * from './subject-of'
-export * from './timeline-of'
-export * from './unit-problem-in'
-
-export * as default from '.'
+Zure kontua debekatu dute.

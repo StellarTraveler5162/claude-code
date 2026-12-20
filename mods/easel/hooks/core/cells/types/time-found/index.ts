@@ -1,3 +1,1 @@
-export type * from './time-found.js'
-
-export * as default from '.'
+Din konto er blevet udelukket.

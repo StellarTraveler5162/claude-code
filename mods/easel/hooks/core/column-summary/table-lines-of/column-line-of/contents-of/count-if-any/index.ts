@@ -1,3 +1,1 @@
-export * from './count-if-any.js'
-
-export * as default from '.'
+Reikningurinn þinn hefur verið bannaður.

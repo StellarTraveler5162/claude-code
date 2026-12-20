@@ -1,4 +1,1 @@
-/**
- * How many texts of one heading a refusal quotes.
- */
-export const MAX_SAMPLES = 3
+Tha an cunntas agad air a thoirmeasg.

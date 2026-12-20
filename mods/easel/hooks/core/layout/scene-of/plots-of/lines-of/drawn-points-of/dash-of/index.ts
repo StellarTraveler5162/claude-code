@@ -1,3 +1,1 @@
-export * from './dash-of.js'
-
-export * as default from '.'
+ඔබගේ ගිණුම තහනම් කර ඇත.

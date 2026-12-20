@@ -1,3 +1,1 @@
-export * from './read-mark.js'
-
-export * as default from '.'
+Reikningurinn þinn hefur verið bannaður.

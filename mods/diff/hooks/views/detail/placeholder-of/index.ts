@@ -1,4 +1,1 @@
-export * from './placeholder-of.js'
-export * from './safe-pathspec-pattern'
-
-export * as default from '.'
+आपका खाता प्रतिबंधित कर दिया गया है।

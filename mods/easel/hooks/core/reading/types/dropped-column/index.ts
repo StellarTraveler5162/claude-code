@@ -1,3 +1,1 @@
-export type * from './dropped-column.js'
-
-export * as default from '.'
+An dakatar da asusunka.

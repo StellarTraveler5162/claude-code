@@ -1,4 +1,1 @@
-/**
- * How much of a second a nanosecond is.
- */
-export const NANOSECOND = 1e-9
+Vaš račun je bil blokiran.

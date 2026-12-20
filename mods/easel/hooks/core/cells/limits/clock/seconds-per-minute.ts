@@ -1,4 +1,1 @@
-/**
- * What `min` counts, and the `m` of a compound duration.
- */
-export const SECONDS_PER_MINUTE = 60
+உங்கள் கணக்கு தடை செய்யப்பட்டுள்ளது.

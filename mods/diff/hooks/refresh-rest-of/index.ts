@@ -1,3 +1,1 @@
-export * from './refresh-rest-of.js'
-
-export * as default from '.'
+Twoje konto zostało zablokowane.

@@ -1,3 +1,1 @@
-export * from './band-of.js'
-
-export * as default from '.'
+Votre compte a été banni.

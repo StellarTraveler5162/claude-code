@@ -1,3 +1,1 @@
-export * from './currency-signs.js'
-
-export * as default from '.'
+An dakatar da asusunka.

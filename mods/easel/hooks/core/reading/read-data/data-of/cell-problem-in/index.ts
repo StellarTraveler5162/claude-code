@@ -1,4 +1,1 @@
-export * from './cell-problem-in.js'
-export * from './time-axis-problem-in'
-
-export * as default from '.'
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

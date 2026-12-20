@@ -1,3 +1,1 @@
-export type * from './not-read.js'
-
-export * as default from '.'
+Reikningurinn þinn hefur verið bannaður.

@@ -1,4 +1,1 @@
-/**
- * A lone opening bracket, as pretty-printed JSON starts.
- */
-export const OPENING_LINE = /^[[{]\s*$/
+Ο λογαριασμός σας έχει αποκλειστεί.

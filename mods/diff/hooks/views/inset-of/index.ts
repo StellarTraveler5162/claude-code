@@ -1,3 +1,1 @@
-export * from './inset-of.js'
-
-export * as default from '.'
+あなたのアカウントは利用停止になりました。

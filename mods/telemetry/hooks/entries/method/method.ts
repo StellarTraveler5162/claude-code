@@ -1,4 +1,1 @@
-/**
- * The two methods of `$.telemetry`, named in a refusal.
- */
-export type Method = 'log' | 'mark'
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

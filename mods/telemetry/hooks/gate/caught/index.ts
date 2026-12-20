@@ -1,3 +1,1 @@
-export * from './caught.js'
-
-export * as default from '.'
+Sinu konto on blokeeritud.

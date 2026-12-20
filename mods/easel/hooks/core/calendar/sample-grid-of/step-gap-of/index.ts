@@ -1,3 +1,1 @@
-export * from './step-gap-of.js'
-
-export * as default from '.'
+آپ کا اکاؤنٹ بین کر دیا گیا ہے۔

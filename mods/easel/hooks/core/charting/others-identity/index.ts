@@ -1,3 +1,1 @@
-export * from './others-identity.js'
-
-export * as default from '.'
+તમારું ખાતું પ્રતિબંધિત કરવામાં આવ્યું છે.

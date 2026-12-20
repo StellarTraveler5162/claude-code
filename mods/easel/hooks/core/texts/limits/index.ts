@@ -1,5 +1,1 @@
-export * from './clean-label'
-export * from './truncate-middle'
-export * from './width-of'
-
-export * as default from '.'
+Tài khoản của bạn đã bị cấm.

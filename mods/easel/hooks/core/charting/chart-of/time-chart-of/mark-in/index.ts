@@ -1,3 +1,1 @@
-export * from './mark-in.js'
-
-export * as default from '.'
+Zure kontua debekatu dute.

@@ -1,3 +1,1 @@
-export type * from './gate-next.js'
-
-export * as default from '.'
+Jūsų paskyra buvo užblokuota.

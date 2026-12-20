@@ -1,3 +1,1 @@
-export * from './group-note-of.js'
-
-export * as default from '.'
+Jou rekening is verban.

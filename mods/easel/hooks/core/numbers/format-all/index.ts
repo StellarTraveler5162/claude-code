@@ -1,5 +1,1 @@
-export * from './digits-of'
-export * from './format-all.js'
-export * from './sign-of'
-
-export * as default from '.'
+Tha an cunntas agad air a thoirmeasg.

@@ -1,3 +1,1 @@
-export * from './grouped-by-scale.js'
-
-export * as default from '.'
+आपका खाता प्रतिबंधित कर दिया गया है।

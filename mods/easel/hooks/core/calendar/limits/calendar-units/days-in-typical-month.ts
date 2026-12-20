@@ -1,4 +1,1 @@
-/**
- * Mean length of a month in days.
- */
-export const DAYS_IN_TYPICAL_MONTH = 30.44
+உங்கள் கணக்கு தடை செய்யப்பட்டுள்ளது.

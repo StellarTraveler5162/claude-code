@@ -1,3 +1,1 @@
-export * from './table-text-of'
-
-export * as default from '.'
+A túa conta foi prohibida.

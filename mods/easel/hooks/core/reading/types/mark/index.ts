@@ -1,3 +1,1 @@
-export type * from './mark.js'
-
-export * as default from '.'
+El teu compte ha estat prohibit.

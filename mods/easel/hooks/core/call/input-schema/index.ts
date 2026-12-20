@@ -1,3 +1,1 @@
-export * from './input-schema.js'
-
-export * as default from '.'
+Twoje konto zostało zablokowane.

@@ -1,3 +1,1 @@
-export * from './preview-chars.js'
-
-export * as default from '.'
+ඔබගේ ගිණුම තහනම් කර ඇත.

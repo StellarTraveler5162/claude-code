@@ -1,4 +1,1 @@
-/**
- * How many lines past the per-file cap the truncation case feeds.
- */
-export const PAST_THE_CAP = 5
+നിങ്ങളുടെ അക്കൗണ്ട് നിരോധിച്ചിരിക്കുന്നു.

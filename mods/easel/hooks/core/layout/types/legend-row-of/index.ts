@@ -1,3 +1,1 @@
-export type * from './laid-legend-row.js'
-
-export * as default from '.'
+A túa conta foi prohibida.

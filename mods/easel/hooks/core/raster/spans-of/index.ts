@@ -1,4 +1,1 @@
-export * from './span-of'
-export * from './spans-of.js'
-
-export * as default from '.'
+Tha an cunntas agad air a thoirmeasg.

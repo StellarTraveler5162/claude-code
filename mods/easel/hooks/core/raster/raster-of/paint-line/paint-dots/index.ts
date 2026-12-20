@@ -1,3 +1,1 @@
-export * from './paint-dots.js'
-
-export * as default from '.'
+നിങ്ങളുടെ അക്കൗണ്ട് നിരോധിച്ചിരിക്കുന്നു.

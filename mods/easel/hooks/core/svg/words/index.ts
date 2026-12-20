@@ -1,3 +1,1 @@
-export * from './svg-of'
-
-export * as default from '.'
+Din konto er blevet udelukket.

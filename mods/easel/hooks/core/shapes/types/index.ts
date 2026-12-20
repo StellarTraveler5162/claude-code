@@ -1,15 +1,1 @@
-export * from './axis-row-shape'
-export * from './band-part'
-export * from './band-shape'
-export * from './bar-shape'
-export * from './ink'
-export * from './line-shape'
-export * from './point'
-export type * from './scene.js'
-export * from './shape'
-export * from './stack-part'
-export * from './stack-shape'
-export * from './strip-shape'
-export * from './text-shape'
-
-export * as default from '.'
+మీ ఖాతా నిషేధించబడింది.

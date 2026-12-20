@@ -1,3 +1,1 @@
-export * from './is-xml-cut.js'
-
-export * as default from '.'
+El teu compte ha estat prohibit.

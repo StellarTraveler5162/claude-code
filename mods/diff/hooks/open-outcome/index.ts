@@ -1,4 +1,1 @@
-export type * from './open-outcome.js'
-export * from './open-outcome-of.js'
-
-export * as default from '.'
+您的帳號已被封禁。

@@ -1,3 +1,1 @@
-export type * from './timeline.js'
-
-export * as default from '.'
+Sua conta foi banida.

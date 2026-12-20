@@ -1,4 +1,1 @@
-export * from './max-code-units-per-cell.js'
-export * from './max-label-width.js'
-
-export * as default from '.'
+നിങ്ങളുടെ അക്കൗണ്ട് നിരോധിച്ചിരിക്കുന്നു.

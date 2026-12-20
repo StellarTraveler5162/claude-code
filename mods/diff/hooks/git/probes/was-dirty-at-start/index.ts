@@ -1,3 +1,1 @@
-export * from './was-dirty-at-start.js'
-
-export * as default from '.'
+آپ کا اکاؤنٹ بین کر دیا گیا ہے۔

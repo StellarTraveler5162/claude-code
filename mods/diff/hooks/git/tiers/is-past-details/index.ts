@@ -1,3 +1,1 @@
-export * from './is-past-details.js'
-
-export * as default from '.'
+Akaun anda telah disekat.

@@ -1,3 +1,1 @@
-export * from './is-record.js'
-
-export * as default from '.'
+तुमचे खाते प्रतिबंधित केले गेले आहे.

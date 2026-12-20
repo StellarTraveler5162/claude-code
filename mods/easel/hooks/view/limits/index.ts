@@ -1,3 +1,1 @@
-export * from './guttered-rows'
-
-export * as default from '.'
+Akaunti yako imefungiwa.

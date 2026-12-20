@@ -1,3 +1,1 @@
-export * from './laid-row.js'
-
-export * as default from '.'
+A túa conta foi prohibida.

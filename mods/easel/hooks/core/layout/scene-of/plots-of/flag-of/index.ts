@@ -1,3 +1,1 @@
-export * from './flag-of.js'
-
-export * as default from '.'
+तुमचे खाते प्रतिबंधित केले गेले आहे.

@@ -1,4 +1,1 @@
-export * from './tail-of'
-export * from './truncate-distinct.js'
-
-export * as default from '.'
+您的帳號已被封禁。

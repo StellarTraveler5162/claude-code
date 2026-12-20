@@ -1,14 +1,1 @@
-export * from './cell-of'
-export * from './cells-under'
-export * from './delimiters'
-export * from './is-text'
-export * from './known-sources'
-export * from './limits'
-export * from './named-table'
-export * from './patterns'
-export * from './table-of-lines'
-export * from './tables-of-text'
-export * from './types'
-export * from './words'
-
-export * as default from '.'
+귀하의 계정이 차단되었습니다.

@@ -1,3 +1,1 @@
-export * from './is-last-of-diff.js'
-
-export * as default from '.'
+Tha an cunntas agad air a thoirmeasg.

@@ -1,4 +1,1 @@
-/**
- * The width that a terminal chart takes where the host gives none.
- */
-export const DEFAULT_COLUMNS = 80
+તમારું ખાતું પ્રતિબંધિત કરવામાં આવ્યું છે.

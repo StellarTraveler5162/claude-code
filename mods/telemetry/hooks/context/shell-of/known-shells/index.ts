@@ -1,3 +1,1 @@
-export * from './known-shells.js'
-
-export * as default from '.'
+Tài khoản của bạn đã bị cấm.

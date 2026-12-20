@@ -1,3 +1,1 @@
-export type * from './environment.js'
-
-export * as default from '.'
+Kontoen din er utestengt.

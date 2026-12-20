@@ -1,3 +1,1 @@
-export * from './still-filling.js'
-
-export * as default from '.'
+Il tuo account è stato bannato.

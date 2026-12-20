@@ -1,3 +1,1 @@
-export * from './separator-width.js'
-
-export * as default from '.'
+Tá do chuntas toirmiscthe.

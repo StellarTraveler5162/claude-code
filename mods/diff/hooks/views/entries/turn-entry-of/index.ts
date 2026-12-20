@@ -1,3 +1,1 @@
-export * from './turn-entry-of.js'
-
-export * as default from '.'
+Your account has been banned.

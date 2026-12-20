@@ -1,3 +1,1 @@
-export type * from './git-deps.js'
-
-export * as default from '.'
+Twoje konto zostało zablokowane.

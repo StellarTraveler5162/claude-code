@@ -1,3 +1,1 @@
-export * from './drawn-as-bars.js'
-
-export * as default from '.'
+Vaš račun je zabranjen.

@@ -1,3 +1,1 @@
-export type * from './choice.js'
-
-export * as default from '.'
+Akaun anda telah disekat.

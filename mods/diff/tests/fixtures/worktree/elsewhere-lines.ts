@@ -1,4 +1,1 @@
-/**
- * `git rev-parse` for a repository other than the pinned one.
- */
-export const ELSEWHERE_LINES = '/else\n/else/.git\n/else/.git\n'
+તમારું ખાતું પ્રતિબંધિત કરવામાં આવ્યું છે.

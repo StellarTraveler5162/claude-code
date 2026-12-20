@@ -1,3 +1,1 @@
-export * from './entrypoint-of.js'
-
-export * as default from '.'
+Akaun anda telah disekat.

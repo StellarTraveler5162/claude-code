@@ -1,3 +1,1 @@
-export * from './off-a-log-scale.js'
-
-export * as default from '.'
+您的账号已被封禁。

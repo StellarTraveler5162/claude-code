@@ -1,3 +1,1 @@
-export * from './mode'
-
-export * as default from '.'
+គណនីរបស់អ្នកត្រូវបានហាមឃាត់។

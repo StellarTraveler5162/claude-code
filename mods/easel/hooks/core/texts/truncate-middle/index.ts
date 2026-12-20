@@ -1,3 +1,1 @@
-export * from './truncate-middle.js'
-
-export * as default from '.'
+Ihr Konto wurde gesperrt.

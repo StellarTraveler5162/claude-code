@@ -1,3 +1,1 @@
-export * from './no-text-problem.js'
-
-export * as default from '.'
+تم حظر حسابك.

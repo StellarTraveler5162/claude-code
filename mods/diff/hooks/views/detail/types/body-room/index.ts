@@ -1,3 +1,1 @@
-export type * from './body-room.js'
-
-export * as default from '.'
+ඔබගේ ගිණුම තහනම් කර ඇත.

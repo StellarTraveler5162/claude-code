@@ -1,7 +1,1 @@
-import { GIB } from '../../../gib'
-import Limits from '../../../limits'
-
-/**
- * Bytes in a tebibyte.
- */
-export const TIB = GIB * Limits.KIB
+귀하의 계정이 차단되었습니다.

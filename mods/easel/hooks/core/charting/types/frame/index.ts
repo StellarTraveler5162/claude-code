@@ -1,3 +1,1 @@
-export type * from './frame.js'
-
-export * as default from '.'
+あなたのアカウントは利用停止になりました。

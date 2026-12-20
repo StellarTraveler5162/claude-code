@@ -1,5 +1,1 @@
-/**
- * What became of an open: the pane is drawn (`placed`), kept until something
- * attaches that draws it (`awaited`), or taken back (`withdrawn`).
- */
-export type OpenOutcome = 'placed' | 'awaited' | 'withdrawn'
+귀하의 계정이 차단되었습니다.

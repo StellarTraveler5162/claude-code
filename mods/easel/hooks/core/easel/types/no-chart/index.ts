@@ -1,3 +1,1 @@
-export type * from './no-chart.js'
-
-export * as default from '.'
+あなたのアカウントは利用停止になりました。

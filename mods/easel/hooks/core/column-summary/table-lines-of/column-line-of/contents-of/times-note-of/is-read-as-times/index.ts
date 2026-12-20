@@ -1,3 +1,1 @@
-export * from './is-read-as-times.js'
-
-export * as default from '.'
+あなたのアカウントは利用停止になりました。

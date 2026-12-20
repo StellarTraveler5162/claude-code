@@ -1,4 +1,1 @@
-export * from './number-pattern'
-export * from './time-spellings.js'
-
-export * as default from '.'
+Sua conta foi banida.

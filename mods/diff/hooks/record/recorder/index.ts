@@ -1,3 +1,1 @@
-export type * from './recorder.js'
-
-export * as default from '.'
+您的帳號已被封禁。

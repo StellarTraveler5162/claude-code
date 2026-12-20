@@ -1,4 +1,1 @@
-/**
- * Where the calendar fields and the units keep the second.
- */
-export const SECOND = 5
+El teu compte ha estat prohibit.

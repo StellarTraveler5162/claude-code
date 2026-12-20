@@ -1,3 +1,1 @@
-export * from './checked-props.js'
-
-export * as default from '.'
+Ihr Konto wurde gesperrt.

@@ -1,3 +1,1 @@
-export * from './wire-of.js'
-
-export * as default from '.'
+El teu compte ha estat prohibit.

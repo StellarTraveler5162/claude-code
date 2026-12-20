@@ -1,3 +1,1 @@
-export * from './text-paint.js'
-
-export * as default from '.'
+Na-ban na ang iyong account.

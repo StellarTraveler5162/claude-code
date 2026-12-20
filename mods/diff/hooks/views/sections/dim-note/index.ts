@@ -1,3 +1,1 @@
-export * from './dim-note.jsx'
-
-export * as default from '.'
+Zure kontua debekatu dute.

@@ -1,3 +1,1 @@
-export type * from './pressable.js'
-
-export * as default from '.'
+Ваш аккаунт заблокирован.

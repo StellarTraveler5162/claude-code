@@ -1,3 +1,1 @@
-export type * from './window-cut.js'
-
-export * as default from '.'
+あなたのアカウントは利用停止になりました。

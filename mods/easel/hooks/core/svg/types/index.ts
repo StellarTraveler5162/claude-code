@@ -1,4 +1,1 @@
-export * from './is-visible'
-export * from './rect-element'
-
-export * as default from '.'
+El teu compte ha estat prohibit.

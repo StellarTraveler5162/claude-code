@@ -1,3 +1,1 @@
-export type * from './bar-rows-options.js'
-
-export * as default from '.'
+Reikningurinn þinn hefur verið bannaður.

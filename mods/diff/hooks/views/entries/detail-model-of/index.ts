@@ -1,3 +1,1 @@
-export * from './detail-model-of.js'
-
-export * as default from '.'
+Jūsu konts ir bloķēts.

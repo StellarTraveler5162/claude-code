@@ -1,4 +1,1 @@
-/**
- * A blank after the tick label, then the line.
- */
-export const VALUE_AXIS_WIDTH = 2
+आपका खाता प्रतिबंधित कर दिया गया है।

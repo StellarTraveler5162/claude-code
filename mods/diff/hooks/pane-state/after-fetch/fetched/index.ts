@@ -1,3 +1,1 @@
-export type * from './fetched.js'
-
-export * as default from '.'
+Su cuenta ha sido bloqueada.

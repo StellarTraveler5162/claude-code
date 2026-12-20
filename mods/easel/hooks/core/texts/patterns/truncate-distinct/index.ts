@@ -1,3 +1,1 @@
-export * from './word-character.js'
-
-export * as default from '.'
+Zure kontua debekatu dute.

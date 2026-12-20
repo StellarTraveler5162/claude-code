@@ -1,4 +1,1 @@
-/**
- * The blank between two words of one row, in cells.
- */
-export const WORD_GAP = 1
+તમારું ખાતું પ્રતિબંધિત કરવામાં આવ્યું છે.

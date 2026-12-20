@@ -1,4 +1,1 @@
-/**
- * The gap at the right of a column, in cells. It sets neighbours apart.
- */
-export const HAIRLINE = 1 / 8
+귀하의 계정이 차단되었습니다.

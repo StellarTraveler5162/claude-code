@@ -1,4 +1,1 @@
-/**
- * The pane's body width in the ordinary cases.
- */
-export const COLUMNS = 60
+Il tuo account è stato bannato.

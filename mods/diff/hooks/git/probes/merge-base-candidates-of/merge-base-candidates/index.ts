@@ -1,3 +1,1 @@
-export type * from './merge-base-candidates.js'
-
-export * as default from '.'
+您的账号已被封禁。

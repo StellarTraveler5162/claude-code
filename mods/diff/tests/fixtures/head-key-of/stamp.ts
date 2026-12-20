@@ -1,4 +1,1 @@
-/**
- * The mtime every stat in the HEAD-key cases answers.
- */
-export const STAMP = 42
+Tài khoản của bạn đã bị cấm.

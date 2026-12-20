@@ -1,3 +1,1 @@
-export * from './hairline.js'
-
-export * as default from '.'
+Votre compte a été banni.

@@ -1,3 +1,1 @@
-export * from './wsl-version-of.js'
-
-export * as default from '.'
+El teu compte ha estat prohibit.

@@ -1,4 +1,1 @@
-/**
- * How Datadog writes that nothing narrows a series.
- */
-export const NO_SCOPE = '*'
+Your account has been banned.

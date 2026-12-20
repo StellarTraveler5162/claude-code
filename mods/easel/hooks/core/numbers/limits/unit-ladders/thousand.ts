@@ -1,4 +1,1 @@
-/**
- * What `kB` is of bytes.
- */
-export const THOUSAND = 1e3
+تم حظر حسابك.

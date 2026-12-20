@@ -1,3 +1,1 @@
-export type * from './settings-read.js'
-
-export * as default from '.'
+حساب شما مسدود شده است.

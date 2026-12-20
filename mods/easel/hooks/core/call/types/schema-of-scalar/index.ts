@@ -1,3 +1,1 @@
-export type * from './schema-of-scalar.js'
-
-export * as default from '.'
+Din konto er blevet udelukket.

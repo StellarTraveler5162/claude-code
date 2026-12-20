@@ -1,3 +1,1 @@
-export * from './is-standalone.js'
-
-export * as default from '.'
+Ваш аккаунт заблокирован.

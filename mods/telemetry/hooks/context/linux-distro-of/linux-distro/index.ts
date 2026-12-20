@@ -1,3 +1,1 @@
-export type * from './linux-distro.js'
-
-export * as default from '.'
+Votre compte a été banni.

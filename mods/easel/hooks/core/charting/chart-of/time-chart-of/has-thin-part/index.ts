@@ -1,3 +1,1 @@
-export * from './has-thin-part.js'
-
-export * as default from '.'
+Jou rekening is verban.

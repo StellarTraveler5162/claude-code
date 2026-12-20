@@ -1,4 +1,1 @@
-export type * from './kit.js'
-export * from './ui'
-
-export * as default from '.'
+Votre compte a été banni.

@@ -1,3 +1,1 @@
-export * from './vcs-markers.js'
-
-export * as default from '.'
+Jou rekening is verban.

@@ -1,3 +1,1 @@
-export * from './checked-value.js'
-
-export * as default from '.'
+Sua conta foi banida.

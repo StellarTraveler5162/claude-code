@@ -1,4 +1,1 @@
-/**
- * How many charts are kept before the newest makes room.
- */
-export const MAX_CACHED_CHARTS = 256
+ਤੁਹਾਡਾ ਖਾਤਾ ਪਾਬੰਦੀਸ਼ੁਦਾ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।

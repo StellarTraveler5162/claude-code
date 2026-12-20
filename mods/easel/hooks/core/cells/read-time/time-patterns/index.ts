@@ -1,4 +1,1 @@
-export * from './clock-then-zone'
-export * from './time-patterns.js'
-
-export * as default from '.'
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

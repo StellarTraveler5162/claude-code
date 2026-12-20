@@ -1,3 +1,1 @@
-export * from './message-of.js'
-
-export * as default from '.'
+החשבון שלך נחסם.

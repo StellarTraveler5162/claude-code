@@ -1,5 +1,1 @@
-import type { Repository } from '../repository'
-
-export type WorkTreeReadLead = (
-  repository: Repository,
-) => Promise<readonly string[] | null>
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

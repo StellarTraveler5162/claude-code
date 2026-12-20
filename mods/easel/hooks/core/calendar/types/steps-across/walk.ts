@@ -1,12 +1,1 @@
-import type { Step } from '../step'
-
-/**
- * Where a walk over the calendar begins, how far each stride goes, and the
- * last instant it may reach.
- */
-export type Walk = {
-  start: readonly number[]
-  step: Step
-  untilMs: number
-  zone: string
-}
+귀하의 계정이 차단되었습니다.

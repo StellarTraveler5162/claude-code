@@ -1,4 +1,1 @@
-export * from './dirty-paths-of.js'
-export * from './status-path-offset'
-
-export * as default from '.'
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

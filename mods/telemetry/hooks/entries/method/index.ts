@@ -1,3 +1,1 @@
-export type * from './method.js'
-
-export * as default from '.'
+Na-ban na ang iyong account.

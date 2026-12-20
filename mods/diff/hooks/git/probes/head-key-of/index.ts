@@ -1,3 +1,1 @@
-export * from './head-key-of.js'
-
-export * as default from '.'
+መለያዎ ታግዷል።

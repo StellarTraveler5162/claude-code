@@ -1,3 +1,1 @@
-export * from './column-named.js'
-
-export * as default from '.'
+Twoje konto zostało zablokowane.

@@ -1,3 +1,1 @@
-export type * from './source.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

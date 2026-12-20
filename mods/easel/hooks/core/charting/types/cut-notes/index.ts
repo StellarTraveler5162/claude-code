@@ -1,3 +1,1 @@
-export type * from './cut-notes-options.js'
-
-export * as default from '.'
+您的账号已被封禁。

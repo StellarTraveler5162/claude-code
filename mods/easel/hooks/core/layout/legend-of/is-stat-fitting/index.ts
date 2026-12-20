@@ -1,3 +1,1 @@
-export * from './is-stat-fitting.js'
-
-export * as default from '.'
+Tài khoản của bạn đã bị cấm.

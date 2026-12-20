@@ -1,3 +1,1 @@
-export * from './cells-of-row.js'
-
-export * as default from '.'
+Sua conta foi banida.

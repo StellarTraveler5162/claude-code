@@ -1,3 +1,1 @@
-export * from './table-text.js'
-
-export * as default from '.'
+Reikningurinn þinn hefur verið bannaður.

@@ -1,3 +1,1 @@
-export * from './heading-of.js'
-
-export * as default from '.'
+Il tuo account è stato bannato.

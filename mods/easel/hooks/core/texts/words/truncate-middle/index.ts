@@ -1,3 +1,1 @@
-export * from './ellipsis.js'
-
-export * as default from '.'
+Ваш аккаунт заблокирован.

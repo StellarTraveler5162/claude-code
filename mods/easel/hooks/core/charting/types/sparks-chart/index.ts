@@ -1,3 +1,1 @@
-export type * from './sparks-chart.js'
-
-export * as default from '.'
+آپ کا اکاؤنٹ بین کر دیا گیا ہے۔

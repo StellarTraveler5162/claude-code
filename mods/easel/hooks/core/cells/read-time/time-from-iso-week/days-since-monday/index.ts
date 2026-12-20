@@ -1,3 +1,1 @@
-export * from './days-since-monday.js'
-
-export * as default from '.'
+ਤੁਹਾਡਾ ਖਾਤਾ ਪਾਬੰਦੀਸ਼ੁਦਾ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।

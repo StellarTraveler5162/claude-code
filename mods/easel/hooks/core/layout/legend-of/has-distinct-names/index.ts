@@ -1,3 +1,1 @@
-export * from './has-distinct-names.js'
-
-export * as default from '.'
+ඔබගේ ගිණුම තහනම් කර ඇත.

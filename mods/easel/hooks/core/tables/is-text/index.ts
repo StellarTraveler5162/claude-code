@@ -1,3 +1,1 @@
-export * from './is-text.js'
-
-export * as default from '.'
+Votre compte a été banni.

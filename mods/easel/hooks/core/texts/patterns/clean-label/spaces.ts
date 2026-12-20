@@ -1,4 +1,1 @@
-/**
- * Runs of spaces, each to be folded into one.
- */
-export const SPACES = / +/g
+Mae eich cyfrif wedi'i wahardd.

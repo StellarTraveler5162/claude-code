@@ -1,3 +1,1 @@
-export * from './choices-limit.js'
-
-export * as default from '.'
+Ваш аккаунт заблокирован.

@@ -1,6 +1,1 @@
-import type Records from '../../records'
-
-/**
- * Shapes name an ink, never a colour, so each surface picks its own value.
- */
-export type Ink = keyof typeof Records.PALETTE
+നിങ്ങളുടെ അക്കൗണ്ട് നിരോധിച്ചിരിക്കുന്നു.

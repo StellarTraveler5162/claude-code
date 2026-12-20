@@ -1,3 +1,1 @@
-export * from './mtime-of.js'
-
-export * as default from '.'
+Tài khoản của bạn đã bị cấm.

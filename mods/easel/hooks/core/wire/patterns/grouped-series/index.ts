@@ -1,3 +1,1 @@
-export * from './one-metric-expression.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

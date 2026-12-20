@@ -1,4 +1,1 @@
-/**
- * Where the calendar fields and the units keep the day of the month.
- */
-export const DAY = 2
+Tài khoản của bạn đã bị cấm.

@@ -1,4 +1,1 @@
-export * from './legend-with.js'
-export * from './max-name-width-of'
-
-export * as default from '.'
+គណនីរបស់អ្នកត្រូវបានហាមឃាត់។

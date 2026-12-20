@@ -1,3 +1,1 @@
-export * from './foot-rows.js'
-
-export * as default from '.'
+మీ ఖాతా నిషేధించబడింది.

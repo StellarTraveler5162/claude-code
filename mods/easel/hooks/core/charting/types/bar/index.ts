@@ -1,3 +1,1 @@
-export type * from './bar.js'
-
-export * as default from '.'
+Ditt konto har blivit avstängt.

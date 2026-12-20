@@ -1,3 +1,1 @@
-export * from './clocked-block.js'
-
-export * as default from '.'
+Twoje konto zostało zablokowane.

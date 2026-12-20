@@ -1,3 +1,1 @@
-export * from './is-kept-to-weekdays.js'
-
-export * as default from '.'
+Sua conta foi banida.

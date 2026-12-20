@@ -1,3 +1,1 @@
-export type * from './fields-to-check.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

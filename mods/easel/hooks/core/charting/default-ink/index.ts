@@ -1,3 +1,1 @@
-export * from './default-ink.js'
-
-export * as default from '.'
+Din konto er blevet udelukket.

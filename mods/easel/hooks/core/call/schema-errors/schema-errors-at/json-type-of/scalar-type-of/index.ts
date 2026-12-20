@@ -1,4 +1,1 @@
-export * from './plain-type-of'
-export * from './scalar-type-of.js'
-
-export * as default from '.'
+तुमचे खाते प्रतिबंधित केले गेले आहे.

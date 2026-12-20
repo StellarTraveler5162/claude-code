@@ -1,3 +1,1 @@
-export * from './roles-of'
-
-export * as default from '.'
+Votre compte a été banni.

@@ -1,3 +1,1 @@
-export * from './shared-transcript.js'
-
-export * as default from '.'
+A túa conta foi prohibida.

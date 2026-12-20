@@ -1,3 +1,1 @@
-export * from './dot-count-of.js'
-
-export * as default from '.'
+તમારું ખાતું પ્રતિબંધિત કરવામાં આવ્યું છે.

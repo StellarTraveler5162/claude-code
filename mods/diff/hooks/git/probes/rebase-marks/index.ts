@@ -1,3 +1,1 @@
-export * from './rebase-marks.js'
-
-export * as default from '.'
+Su cuenta ha sido bloqueada.

@@ -1,4 +1,1 @@
-export * from './stat-columns-of.js'
-export * from './stat-count-of'
-
-export * as default from '.'
+Mae eich cyfrif wedi'i wahardd.

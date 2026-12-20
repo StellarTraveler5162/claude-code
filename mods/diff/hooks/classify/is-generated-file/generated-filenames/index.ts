@@ -1,3 +1,1 @@
-export * from './generated-filenames.js'
-
-export * as default from '.'
+A sua conta foi banida.

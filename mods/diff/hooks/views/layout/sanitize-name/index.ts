@@ -1,3 +1,1 @@
-export * from './sanitize-name.js'
-
-export * as default from '.'
+החשבון שלך נחסם.

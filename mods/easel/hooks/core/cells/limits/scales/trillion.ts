@@ -1,4 +1,1 @@
-/**
- * What `T` multiplies by.
- */
-export const TRILLION = 1e12
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

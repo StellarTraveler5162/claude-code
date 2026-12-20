@@ -1,3 +1,1 @@
-export * from './currency-multiples.js'
-
-export * as default from '.'
+An dakatar da asusunka.

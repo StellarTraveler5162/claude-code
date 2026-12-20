@@ -1,3 +1,1 @@
-export * from './repository-lines.js'
-
-export * as default from '.'
+A sua conta foi banida.

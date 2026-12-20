@@ -1,3 +1,1 @@
-export * from './cell-parts.js'
-
-export * as default from '.'
+החשבון שלך נחסם.

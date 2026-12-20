@@ -1,4 +1,1 @@
-/**
- * The cells a wide code point takes, such as a CJK ideograph.
- */
-export const WIDE_WIDTH = 2
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

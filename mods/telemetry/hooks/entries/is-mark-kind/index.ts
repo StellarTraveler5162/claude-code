@@ -1,3 +1,1 @@
-export * from './is-mark-kind.js'
-
-export * as default from '.'
+ਤੁਹਾਡਾ ਖਾਤਾ ਪਾਬੰਦੀਸ਼ੁਦਾ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।

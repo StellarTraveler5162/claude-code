@@ -1,3 +1,1 @@
-export * from './diff-stat.jsx'
-
-export * as default from '.'
+Tá do chuntas toirmiscthe.

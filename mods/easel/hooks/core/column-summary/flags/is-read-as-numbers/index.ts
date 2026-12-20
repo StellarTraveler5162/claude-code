@@ -1,3 +1,1 @@
-export * from './is-named-as-y.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

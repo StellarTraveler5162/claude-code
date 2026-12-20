@@ -1,3 +1,1 @@
-export * from './blank-lines.js'
-
-export * as default from '.'
+Contul tău a fost blocat.

@@ -1,3 +1,1 @@
-export * from './series-told-apart.js'
-
-export * as default from '.'
+ඔබගේ ගිණුම තහනම් කර ඇත.

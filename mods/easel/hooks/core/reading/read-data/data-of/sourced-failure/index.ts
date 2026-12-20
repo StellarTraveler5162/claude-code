@@ -1,3 +1,1 @@
-export * from './sourced-failure.js'
-
-export * as default from '.'
+Contul tău a fost blocat.

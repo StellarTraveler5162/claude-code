@@ -1,3 +1,1 @@
-export type * from './series-identity.js'
-
-export * as default from '.'
+Contul tău a fost blocat.

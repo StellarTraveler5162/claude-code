@@ -1,3 +1,1 @@
-export * from './data-fill.js'
-
-export * as default from '.'
+Zure kontua debekatu dute.

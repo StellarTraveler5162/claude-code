@@ -1,4 +1,1 @@
-/**
- * What `k` multiplies by.
- */
-export const THOUSAND = 1e3
+គណនីរបស់អ្នកត្រូវបានហាមឃាត់។

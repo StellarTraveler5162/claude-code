@@ -1,3 +1,1 @@
-export type * from './partition.js'
-
-export * as default from '.'
+Akaun anda telah disekat.

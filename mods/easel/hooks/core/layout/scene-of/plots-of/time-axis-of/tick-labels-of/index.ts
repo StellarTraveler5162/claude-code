@@ -1,3 +1,1 @@
-export * from './tick-labels-of.js'
-
-export * as default from '.'
+Tha an cunntas agad air a thoirmeasg.

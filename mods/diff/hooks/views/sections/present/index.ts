@@ -1,3 +1,1 @@
-export * from './present.js'
-
-export * as default from '.'
+Il tuo account è stato bannato.

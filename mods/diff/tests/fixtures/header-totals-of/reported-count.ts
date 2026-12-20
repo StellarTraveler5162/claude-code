@@ -1,4 +1,1 @@
-/**
- * The file count git reported, two more than the rows stored.
- */
-export const REPORTED_COUNT = 4
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

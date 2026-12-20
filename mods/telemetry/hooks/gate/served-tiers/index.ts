@@ -1,3 +1,1 @@
-export * from './served-tiers.js'
-
-export * as default from '.'
+Votre compte a été banni.

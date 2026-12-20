@@ -1,3 +1,1 @@
-export * from './hunk-header.js'
-
-export * as default from '.'
+Sua conta foi banida.

@@ -1,3 +1,1 @@
-export * from './summed-samples-of.js'
-
-export * as default from '.'
+Tha an cunntas agad air a thoirmeasg.

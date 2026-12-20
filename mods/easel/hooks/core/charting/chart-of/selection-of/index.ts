@@ -1,5 +1,1 @@
-export * from './order-by-name'
-export * from './others-of'
-export * from './selection-of.js'
-
-export * as default from '.'
+നിങ്ങളുടെ അക്കൗണ്ട് നിരോധിച്ചിരിക്കുന്നു.

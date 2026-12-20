@@ -1,3 +1,1 @@
-export type * from './charted-call.js'
-
-export * as default from '.'
+គណនីរបស់អ្នកត្រូវបានហាមឃាត់។

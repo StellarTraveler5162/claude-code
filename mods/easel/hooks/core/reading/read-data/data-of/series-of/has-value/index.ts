@@ -1,3 +1,1 @@
-export * from './has-value.js'
-
-export * as default from '.'
+Votre compte a été banni.

@@ -1,3 +1,1 @@
-export type * from './one-per-plot-count.js'
-
-export * as default from '.'
+Ditt konto har blivit avstängt.

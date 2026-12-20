@@ -1,4 +1,1 @@
-/**
- * The attribute of a field that holds no value, and no other that ends alike.
- */
-export const XML_NULL = /(?:^|\s)null="true"/
+உங்கள் கணக்கு தடை செய்யப்பட்டுள்ளது.

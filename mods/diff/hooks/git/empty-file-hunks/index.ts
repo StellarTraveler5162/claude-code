@@ -1,3 +1,1 @@
-export * from './empty-file-hunks.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

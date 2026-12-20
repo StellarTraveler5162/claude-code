@@ -1,3 +1,1 @@
-export type * from './identity.js'
-
-export * as default from '.'
+Ditt konto har blivit avstängt.

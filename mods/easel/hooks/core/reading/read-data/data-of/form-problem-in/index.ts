@@ -1,3 +1,1 @@
-export * from './form-problem-in.js'
-
-export * as default from '.'
+Tha an cunntas agad air a thoirmeasg.

@@ -1,3 +1,1 @@
-export * from './is-one-table.js'
-
-export * as default from '.'
+ບັນຊີຂອງທ່ານຖືກຫ້າມແລ້ວ.

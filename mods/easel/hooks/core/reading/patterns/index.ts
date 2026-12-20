@@ -1,3 +1,1 @@
-export * from './read-data'
-
-export * as default from '.'
+আপনার অ্যাকাউন্ট নিষিদ্ধ করা হয়েছে।

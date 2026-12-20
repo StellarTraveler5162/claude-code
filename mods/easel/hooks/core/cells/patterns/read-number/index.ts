@@ -1,5 +1,1 @@
-export * from './compound-duration.js'
-export * from './nonzero-digit.js'
-export * from './plain-number.js'
-
-export * as default from '.'
+您的帳號已被封禁。

@@ -1,3 +1,1 @@
-export * from './month-name.js'
-
-export * as default from '.'
+Ο λογαριασμός σας έχει αποκλειστεί.

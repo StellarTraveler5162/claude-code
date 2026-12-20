@@ -1,3 +1,1 @@
-export * from './are-paired.js'
-
-export * as default from '.'
+あなたのアカウントは利用停止になりました。

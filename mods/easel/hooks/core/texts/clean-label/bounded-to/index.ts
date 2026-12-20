@@ -1,3 +1,1 @@
-export * from './bounded-to.js'
-
-export * as default from '.'
+حساب شما مسدود شده است.

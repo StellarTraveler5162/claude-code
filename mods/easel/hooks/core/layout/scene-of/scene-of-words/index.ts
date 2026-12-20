@@ -1,3 +1,1 @@
-export * from './scene-of-words.js'
-
-export * as default from '.'
+您的账号已被封禁。

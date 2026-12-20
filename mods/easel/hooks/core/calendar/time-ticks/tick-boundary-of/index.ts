@@ -1,3 +1,1 @@
-export * from './tick-boundary-of.js'
-
-export * as default from '.'
+Mae eich cyfrif wedi'i wahardd.

@@ -1,3 +1,1 @@
-export * from './is-standalone.js'
-
-export * as default from '.'
+Vaš račun je zabranjen.

@@ -1,3 +1,1 @@
-export * from './invisible-codes.js'
-
-export * as default from '.'
+आपका खाता प्रतिबंधित कर दिया गया है।

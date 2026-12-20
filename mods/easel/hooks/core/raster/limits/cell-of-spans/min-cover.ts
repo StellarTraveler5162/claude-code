@@ -1,4 +1,1 @@
-/**
- * A part that covers fewer eighths of a cell than this has no ink in it.
- */
-export const MIN_COVER = 0.5
+あなたのアカウントは利用停止になりました。

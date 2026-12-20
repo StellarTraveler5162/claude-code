@@ -1,3 +1,1 @@
-export * from './uuid-length-floor.js'
-
-export * as default from '.'
+Jūsu konts ir bloķēts.

@@ -1,3 +1,1 @@
-export * from './jetbrains-ides.js'
-
-export * as default from '.'
+သင့်အကောင့်ကို ပိတ်ပင်ထားသည်။

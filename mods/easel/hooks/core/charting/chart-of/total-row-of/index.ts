@@ -1,3 +1,1 @@
-export * from './total-row-of.js'
-
-export * as default from '.'
+Reikningurinn þinn hefur verið bannaður.

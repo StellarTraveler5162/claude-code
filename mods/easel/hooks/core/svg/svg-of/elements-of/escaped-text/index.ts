@@ -1,3 +1,1 @@
-export * from './escaped-text.js'
-
-export * as default from '.'
+Vaš račun je zabranjen.

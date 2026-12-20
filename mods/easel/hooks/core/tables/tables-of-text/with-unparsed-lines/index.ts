@@ -1,3 +1,1 @@
-export * from './with-unparsed-lines.js'
-
-export * as default from '.'
+あなたのアカウントは利用停止になりました。

@@ -1,3 +1,1 @@
-export * from './guttered-rows.jsx'
-
-export * as default from '.'
+El teu compte ha estat prohibit.

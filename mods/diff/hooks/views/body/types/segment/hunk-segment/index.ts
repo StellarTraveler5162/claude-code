@@ -1,3 +1,1 @@
-export type * from './hunk-segment.js'
-
-export * as default from '.'
+Your account has been banned.

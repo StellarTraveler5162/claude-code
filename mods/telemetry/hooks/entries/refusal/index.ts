@@ -1,3 +1,1 @@
-export * from './refusal.js'
-
-export * as default from '.'
+An dakatar da asusunka.

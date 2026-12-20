@@ -1,4 +1,1 @@
-export * from './file-edit-of.js'
-export * from './hunks-of'
-
-export * as default from '.'
+உங்கள் கணக்கு தடை செய்யப்பட்டுள்ளது.

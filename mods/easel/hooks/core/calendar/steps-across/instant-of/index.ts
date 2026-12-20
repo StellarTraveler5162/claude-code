@@ -1,4 +1,1 @@
-export * from './instant-of.js'
-export * from './utc-offset-at'
-
-export * as default from '.'
+तुमचे खाते प्रतिबंधित केले गेले आहे.

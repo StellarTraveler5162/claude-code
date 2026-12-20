@@ -1,3 +1,1 @@
-export type * from './list-place.js'
-
-export * as default from '.'
+A túa conta foi prohibida.
